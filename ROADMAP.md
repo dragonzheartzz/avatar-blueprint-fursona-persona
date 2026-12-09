@@ -1,7 +1,7 @@
 # Avatar Blueprint: Roadmap
 
-**Last updated:** 19 November 2026  
-**Current stage:** Stage 1 concept definition (working vision recorded; detailed requirements remain open)  
+**Last updated:** 9 December 2026  
+**Current stage:** Stage 1 Athena service design and requirements (handoff issued 8 December; receipt/commencement UNVERIFIED)  
 **Overall status:** Concept-stage project. No implementation or commercial launch authorised by this roadmap.
 
 ## Purpose
@@ -25,7 +25,7 @@ Roadmap stages are proposed sequencing, not automatic authority to execute. Each
 
 ## Stage 1: Service definition and requirements
 
-**Status: IN DISCUSSION / WORKING VISION DOCUMENTED 19 NOVEMBER 2026; DETAILED REQUIREMENTS OPEN**
+**Status: ATHENA PLANNING HANDOFF ISSUED 8 DECEMBER 2026; RECEIPT / COMMENCEMENT UNVERIFIED**
 
 Tilly and Metis have agreed a current concept-level service vision, recorded in the README. It is a working direction to guide further discussion and decisions, not a completed operational specification or authority for implementation.
 
@@ -54,7 +54,9 @@ Remaining candidate requirements work:
 - Define human review, automation boundaries, delivery-time, quality and correction measures.
 - Capture customer language, motivations, pain points, objections and willingness-to-pay evidence through the appropriate research remit.
 
-**Next gate:** Tilly decides whether and how to progress from this shared concept into a bounded requirements/specification exercise. No Athena hand-off or specialist commission has been made. The historical 28 October recommendation to advance to Athena planning remains a recommendation, not approval.
+**Current authorised work:** Athena's bounded service-design and planning task under [AB-ATHENA-PLAN-001](https://github.com/dragonzheartzz/Boardroom-Shared/blob/main/Work/03_Handoffs/20261208_METIS_AVATAR-BLUEPRINT_Athena-Design-and-Planning-Handoff_v01.md). The handoff was issued on 8 December 2026. The inspected repository trail contains no planning return or downstream Avatar Blueprint handoff; Athena's receipt, acknowledgement and commencement remain UNVERIFIED because private specialist communications were not inspected.
+
+**Next decision gate:** Athena's planning output should recommend the next step and identify its proposed recipient, rationale, dependencies and decision owner. The task-specific sequence remains controlling: Stage 2 Pheme market/consumer validation is future and uncommissioned; Stage 3 is an explicit CEO falsification decision gate; Stage 4 Daedalus technical architecture is conditional on a genuine technical need and the preceding CEO decision. No automatic Athena-to-Daedalus transition applies here. The general Boardroom pipeline governs progression of authorised work; the task-specific brief determines which stages are commissioned and which gates apply.
 
 ## Stage 2: Source and competitor validation
 
@@ -151,4 +153,4 @@ Remaining candidate requirements work:
 
 ## Current next step
 
-The repository foundation and historical-document import were completed and verified on 19 November 2026. Tilly and Metis have now documented a shared working service vision in the README and this roadmap. The next step is continued CEO/Metis discussion and, when Tilly decides, a bounded requirements/specification exercise. No Athena hand-off or specialist commission has been made. Do not treat the October recommendation as approval.
+The repository foundation and historical-document import were completed and verified on 19 November 2026. Tilly and Metis documented a shared working service vision. A bounded Athena planning handoff was issued on 8 December 2026 (AB-ATHENA-PLAN-001). The accessible repository trail does not establish Athena's acknowledgement or commencement, and no planning return has been found; status remains UNVERIFIED pending a direct progress check. A sent handoff, repository commit or Monitor observation is not proof of receipt or work started. No other specialist is commissioned by this roadmap.
