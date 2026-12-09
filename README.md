@@ -4,7 +4,7 @@
 **Service:** Avatar Blueprint  
 **Initial ecosystem under investigation:** VRChat  
 **Project stage:** Service vision and concept definition  
-**Last updated:** 19 November 2026
+**Last updated:** 9 December 2026
 
 ## Service brief
 
@@ -149,11 +149,13 @@ Asset purchases are separate from our service fee unless a future offer explicit
 
 ### Current project position
 
-The initial concept and research brief were created on 27 October 2026. A three-perspective review was completed on 28 October 2026. On 19 November 2026, Tilly and Metis developed and agreed the current working service vision recorded in this brief.
+The initial concept and research brief were created on 27 October 2026. A three-perspective review was completed on 28 October 2026. On 19 November 2026, Tilly and Metis developed and agreed the current working service vision recorded in this brief. On 8 December 2026, a CEO-instructed planning handoff (AB-ATHENA-PLAN-001) was issued to Athena. A 9 December repository-trail review found no recorded planning return or downstream Avatar Blueprint handoff in the inspected repositories. Athena's receipt, acknowledgement and commencement remain **UNVERIFIED** because private specialist communications were not inspected.
 
-This is a concept-level direction for Stage 1, not a completed operational specification. Exact tiers, intake, deliverable schemas, supported sources, automation design, quality controls, prices, customer terms and delivery economics still require definition and validation.
+This remains a concept-level direction, not a completed operational specification. Athena's bounded planning work is the only currently commissioned specialist stage. The original task-specific sequence remains controlling: Pheme market/consumer validation is a future, uncommissioned stage; the explicit CEO falsification decision gate follows; Daedalus technical architecture is conditional on a genuine technical need and the relevant preceding decision. Later pilot, operations and commercial stages require separate decisions. The general Boardroom pipeline does not automatically route this project through every specialist.
 
-**Current status: repository foundation verified; service vision documented; detailed requirements and subsequent stages remain open.** No implementation, customer testing, spending, marketplace integration, asset acquisition or launch is authorised by this README.
+Exact tiers, intake, deliverable schemas, supported sources, automation design, quality controls, prices, customer terms and delivery economics remain to be defined and validated through authorised planning and any later approved work.
+
+**Current status: service vision documented; Athena planning handoff issued; receipt and work commencement UNVERIFIED.** No Pheme research, Daedalus architecture, implementation, customer testing, spending, marketplace integration, asset acquisition, public promotion or launch is authorised by this README.
 
 The existing research identified free discovery substitutes, adjacent paid creator services, unvalidated standalone demand and meaningful labour/compatibility risks. Those challenges remain live. See the [historical research log](docs/Research-Log-2026-10-27-onward.md) and [three-perspective review](docs/Three-Perspective-Review-2026-10-28.md).
 
