@@ -14,6 +14,29 @@ This ledger records material project history, decisions and the provenance of do
 
 ## Entries
 
+### AB-2026-12-15-001: CEO decisions and direction for Athena planning v02
+
+**Date:** 15 December 2026  
+**Status:** CEO DECISIONS RECORDED / PLANNING CONTINUES  
+**Authority:** Tilly, CEO, explicit decisions in the Avatar Blueprint project discussion on 15 December 2026.  
+**Decision record:** [AB-CEO-DECISIONS-001](docs/20261215_CEO-Decisions_AB-CEO-DECISIONS-001.md).  
+**Boardroom handoff:** [CEO decisions and direction for Athena v02](https://github.com/dragonzheartzz/Boardroom-Shared/blob/main/Work/03_Handoffs/20261215_METIS_AVATAR-BLUEPRINT_CEO-Decisions-and-Athena-v02-Direction_v01.md).
+
+**Decisions:**
+1. Falsification-first approach: **APPROVED**. Try to disprove the business case cheaply before investing in building it, including testing whether free tools and creator-sourcing routes already solve enough of the customer's problem.
+2. Research approach: **DESK-BASED APPROVED**. Metered browser tooling is not authorised for the proposed timed common-brief comparison at this stage.
+3. Initial ecosystem: **VRChat PROVISIONALLY APPROVED**. Retain both humanoid and anthropomorphic characters within intended service scope. This supersedes Athena v01's exclusion of anthropomorphic work; it is not a permanent or exclusive platform commitment.
+4. Pheme: **DEFERRED / NOT COMMISSIONED**. Complete planning and clarify evidence needs first. Any Pheme research requires separate CEO authorisation.
+
+**Direction to Athena:** Complete planning specification v02 under the existing planning authority. Preserve the original Discover → Consolidate → Choose → Create customer-facing framing as a flexible journey. Complete the customer journey/operating model, deliverables catalogue, detailed requirements, Pheme research brief as a planning artefact only, decision/open-question log and stage-gated plan.
+
+**Current boundaries:** No Pheme commission, metered browser use, Daedalus architecture, build, prototype, pilot, customer testing, spending, purchases, subscriptions, marketplace integration, promotion, commercial commitment or launch is authorised by these decisions. Auto-Avatars remains separate and is not a prerequisite.
+
+**Next action:** Athena completes v02 and returns its exact path/revision and remaining gaps to Metis. Metis retains operational oversight and review. PEA maintains bounded communications and queue tracking. Tilly need not intervene unless a new reserved decision, material risk or genuine blocker arises.
+
+**Verification note:** The decision record and Boardroom handoff were created in their respective GitHub repositories on 15 December 2026. Repository persistence is to be verified by readback. This entry does not claim Athena has received the handoff or completed v02.
+
+
 ### AB-2026-12-09-001: Athena planning handoff and pipeline-trail reconciliation
 
 **Date:** 9 December 2026  
