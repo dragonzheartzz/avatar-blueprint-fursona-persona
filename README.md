@@ -2,9 +2,20 @@
 
 **Project:** Aletheia Emergence  
 **Service:** Avatar Blueprint  
-**Initial ecosystem under investigation:** VRChat  
-**Project stage:** Stage 1 Athena service design and requirements (handoff issued; receipt/commencement UNVERIFIED)  
-**Last updated:** 9 December 2026
+**Initial ecosystem:** VRChat (provisional CEO-approved focus, 15 December 2026)  
+**Project stage:** Stage 1 Athena service design and requirements (Athena v02 planning in progress; CEO decisions recorded)  
+**Character scope:** Humanoid and anthropomorphic characters  
+**Last updated:** 15 December 2026
+
+## Current planning direction (CEO decisions, 15 December 2026)
+
+- Falsification-first planning is approved: try to disprove the business case cheaply before investing in building the service.
+- Research/comparison remains desk-based for now. Metered browser tooling is not authorised.
+- VRChat is the provisional initial ecosystem focus. Both humanoid and anthropomorphic character types remain in the intended service scope.
+- Pheme research is deferred and remains uncommissioned until the planning work clarifies a genuine need and Tilly separately authorises it.
+- These are planning decisions only. They do not authorise a build, prototype, pilot, customer testing, spending, asset purchases, external contact, promotion or launch.
+
+See the [CEO decision record](docs/20261215_CEO-Decisions_AB-CEO-DECISIONS-001.md) and [project roadmap](ROADMAP.md).
 
 ## Service brief
 
