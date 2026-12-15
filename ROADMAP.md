@@ -1,7 +1,7 @@
 # Avatar Blueprint: Roadmap
 
-**Last updated:** 9 December 2026  
-**Current stage:** Stage 1 Athena service design and requirements (handoff issued 8 December; receipt/commencement UNVERIFIED)  
+**Last updated:** 15 December 2026  
+**Current stage:** Stage 1 Athena service design and requirements (planning specification v02 in progress; CEO decisions recorded 15 December)  
 **Overall status:** Concept-stage project. No implementation or commercial launch authorised by this roadmap.
 
 ## Purpose
@@ -25,9 +25,9 @@ Roadmap stages are proposed sequencing, not automatic authority to execute. Each
 
 ## Stage 1: Service definition and requirements
 
-**Status: ATHENA PLANNING HANDOFF ISSUED 8 DECEMBER 2026; RECEIPT / COMMENCEMENT UNVERIFIED**
+**Status: IN PROGRESS — Athena planning specification v02 underway under existing planning authority; CEO decisions recorded 15 December 2026.**
 
-Tilly and Metis have agreed a current concept-level service vision, recorded in the README. It is a working direction to guide further discussion and decisions, not a completed operational specification or authority for implementation.
+Tilly and Metis have agreed a concept-level service vision, recorded in the README. On 15 December 2026, Tilly made the four CEO decisions recorded in [AB-CEO-DECISIONS-001](docs/20261215_CEO-Decisions_AB-CEO-DECISIONS-001.md). These decisions direct completion of Athena's planning specification; they do not authorise implementation.
 
 Agreed direction:
 - The service supports customers at different starting points: an early idea, an existing character concept/sheet, an existing avatar, or a precise brief for discovery or creation.
@@ -39,7 +39,9 @@ Agreed direction:
 - The service can progress from idea to character sheet, visual blueprint and costing, then optionally to individually created assets or a separate Auto-Avatars production service. Customers may enter at any point and stop with a useful standalone deliverable.
 - The emotional objective is to take the customer's character seriously, respect their creative ownership and help them achieve something personal they can love and grow attached to.
 - The blueprint must remain useful independently and customers remain free to use any creator.
-- Pheme is responsible for consumer research and market intelligence. Iris is responsible for advertising and marketing. No specialist has been commissioned by this discussion.
+- Pheme is responsible for consumer research and market intelligence. Iris is responsible for advertising and marketing. Pheme remains uncommissioned; Tilly has deferred any commission until the planning work clarifies whether and what evidence is needed.
+- VRChat is provisionally approved as the initial ecosystem focus. Both humanoid and anthropomorphic character types remain in intended service scope.
+- Falsification-first planning is approved. The current research approach is desk-based; metered browser tooling is not authorised.
 
 Remaining candidate requirements work:
 - Define customer intake and briefing routes, including when a template is useful versus conversation or delegation.
@@ -54,9 +56,9 @@ Remaining candidate requirements work:
 - Define human review, automation boundaries, delivery-time, quality and correction measures.
 - Capture customer language, motivations, pain points, objections and willingness-to-pay evidence through the appropriate research remit.
 
-**Current authorised work:** Athena's bounded service-design and planning task under [AB-ATHENA-PLAN-001](https://github.com/dragonzheartzz/Boardroom-Shared/blob/main/Work/03_Handoffs/20261208_METIS_AVATAR-BLUEPRINT_Athena-Design-and-Planning-Handoff_v01.md). The handoff was issued on 8 December 2026. The inspected repository trail contains no planning return or downstream Avatar Blueprint handoff; Athena's receipt, acknowledgement and commencement remain UNVERIFIED because private specialist communications were not inspected.
+**Current authorised work:** Athena's bounded service-design and planning task under [AB-ATHENA-PLAN-001](https://github.com/dragonzheartzz/Boardroom-Shared/blob/main/Work/03_Handoffs/20261208_METIS_AVATAR-BLUEPRINT_Athena-Design-and-Planning-Handoff_v01.md), with CEO direction recorded in [AB-CEO-DECISIONS-001](docs/20261215_CEO-Decisions_AB-CEO-DECISIONS-001.md) and the [15 December Boardroom handoff](https://github.com/dragonzheartzz/Boardroom-Shared/blob/main/Work/03_Handoffs/20261215_METIS_AVATAR-BLUEPRINT_CEO-Decisions-and-Athena-v02-Direction_v01.md). PEA reports that Athena acknowledged and began v02 planning; the v02 artefact itself has not yet been located in the inspected Boardroom handoff folder.
 
-**Next decision gate:** Athena's planning output should recommend the next step and identify its proposed recipient, rationale, dependencies and decision owner. The task-specific sequence remains controlling: Stage 2 Pheme market/consumer validation is future and uncommissioned; Stage 3 is an explicit CEO falsification decision gate; Stage 4 Daedalus technical architecture is conditional on a genuine technical need and the preceding CEO decision. No automatic Athena-to-Daedalus transition applies here. The general Boardroom pipeline governs progression of authorised work; the task-specific brief determines which stages are commissioned and which gates apply.
+**Next gate:** Athena completes v02 and returns it to Metis for review against the original handoff and the 15 December CEO decisions. The four CEO decisions in v01 are now settled at the statuses recorded in AB-CEO-DECISIONS-001. Pheme remains uncommissioned. Daedalus remains untriggered unless a genuine technical need is established and the applicable task-specific gate is satisfied. No automatic Athena-to-Daedalus transition applies here. Any later research execution, timed/metred comparison, prototype, customer test, pilot, spending or launch requires the relevant separate authority.
 
 ## Stage 2: Source and competitor validation
 
@@ -153,4 +155,4 @@ Remaining candidate requirements work:
 
 ## Current next step
 
-The repository foundation and historical-document import were completed and verified on 19 November 2026. Tilly and Metis documented a shared working service vision. A bounded Athena planning handoff was issued on 8 December 2026 (AB-ATHENA-PLAN-001). The accessible repository trail does not establish Athena's acknowledgement or commencement, and no planning return has been found; status remains UNVERIFIED pending a direct progress check. A sent handoff, repository commit or Monitor observation is not proof of receipt or work started. No other specialist is commissioned by this roadmap.
+Athena completes planning specification v02 under the existing planning authority, incorporating the CEO decisions recorded 15 December 2026. Metis reviews the returned draft and coordinates any next step within authority. PEA maintains bounded communications and updates the task queue. Pheme remains uncommissioned; Daedalus remains untriggered. The v02 draft has not yet been verified in the inspected Boardroom handoff folder. No implementation, pilot, spending, customer testing or launch is authorised.
