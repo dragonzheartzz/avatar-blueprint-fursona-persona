@@ -140,3 +140,20 @@ The imported source files were copied from the Tuesday Company Market Research w
 - No specialist has been commissioned; Pheme's research and Iris's marketing remits are recorded for future routing when authorised.
 - Exact tier names, deliverables, intake routes, supported sources, report schema, automation design, delivery economics and pricing remain unresolved.
 - No customer-facing test, software build, marketplace integration, asset acquisition, paid offer or launch is recorded as authorised here.
+
+
+### AB-2026-12-17-001: CEO commissions bounded Pheme D4 research
+
+**Date:** 17 December 2026  
+**Status:** COMMISSIONED — task brief filed; Pheme acknowledgement and commencement pending  
+**Authority:** Tilly, CEO, explicit instruction on 17 December 2026. This reverses the 15 December D4 deferral for the bounded research described below only.  
+**Decision addendum:** [AB-CEO-DECISIONS-002](docs/20261217_CEO-Decision-Addendum_D4-Pheme-Research-Commission.md).  
+**Boardroom handoff:** [Pheme D4 research brief v01](https://github.com/dragonzheartzz/Boardroom-Shared/blob/main/Work/03_Handoffs/20261217_METIS_AVATAR-BLUEPRINT_Pheme-D4-Research-Brief_v01.md).
+
+**Commission:** Pheme is assigned public, manually inspected desk research against A1 (recent sourcing/compatibility problems and customer context), A2 (substitutes and reported gaps, including counterexamples where free tools suffice), A3 (portable blueprint versus finished avatar/creator commission), A16 (humanoid/anthropomorphic differences), and customer language. The initial cap is 6.0 hours and £0, tracked separately from the existing T1–T5/A14 evidence assignment.
+
+**Explicit exclusions:** No customer outreach, interviews, surveys, recruitment, purchase-intent testing, simulated-human/automated-avatar respondents, paid or metered tooling, scraping, crawling, scripted browsing, bulk extraction, account creation, purchases, bookings or quote requests. Pheme does not change or score the T1–T5/A14 protocol. Public discussion is qualitative evidence, not a representative sample or proof of willingness to pay.
+
+**Separate future workflow question:** Tilly wants a more flexible way to work with simulated human/automated-avatar participants and external consultants, with bias controls. This is to be designed in the main Avatar Blueprint project chat. It is expressly outside Pheme's current D4 assignment and is not yet commissioned.
+
+**Next action:** Pheme to acknowledge the handoff, confirm exclusions and filing paths, then issue a GMT start notice. Metis to review the completed evidence log/report against the acceptance criteria. No later project stage, build, pilot, spending or launch is authorised by this commission.
